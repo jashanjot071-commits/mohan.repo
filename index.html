@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohan Singh Arora | Advocate — Civil &amp; Criminal Law, Ludhiana</title>
+<meta name="description" content="Mohan Singh Arora, Advocate. Civil and criminal practice before the District Courts of Ludhiana and the Punjab & Haryana High Court. 21+ years at the Bar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,450;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#12213B;
+    --ink-2:#1A2E4E;
+    --parchment:#F3EFE0;
+    --parchment-dim:#E7E1CC;
+    --brass:#B08D4F;
+    --brass-bright:#C9A661;
+    --maroon:#7A1F2B;
+    --charcoal:#211E1A;
+    --line-dark: rgba(243,239,224,0.14);
+    --line-light: rgba(33,30,26,0.12);
+    --shadow: 0 20px 50px -20px rgba(18,33,59,0.35);
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter', sans-serif;
+    color:var(--charcoal);
+    background:var(--parchment);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  img{max-width:100%; display:block;}
+  a{color:inherit; text-decoration:none;}
+  ul{list-style:none;}
+
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.72rem;
+    letter-spacing:0.22em;
+    text-transform:uppercase;
+    font-weight:500;
+  }
+
+  h1,h2,h3{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    letter-spacing:-0.01em;
+  }
+
+  .container{
+    width:100%;
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 32px;
+  }
+
+  /* ===== NAV ===== */
+  header.nav{
+    position:fixed;
+    top:0; left:0; right:0;
+    z-index:100;
+    background:rgba(18,33,59,0.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line-dark);
+    transition:background .3s ease;
+  }
+  .nav-inner{
+    max-width:1180px;
+    margin:0 auto;
+    padding:18px 32px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+  }
+  .brand{
+    color:var(--parchment);
+    font-family:'Fraunces', serif;
+    font-size:1.15rem;
+    font-weight:600;
+    letter-spacing:0.01em;
+  }
+  .brand span{color:var(--brass-bright);}
+  nav.links{
+    display:flex;
+    gap:36px;
+  }
+  nav.links a{
+    color:var(--parchment-dim);
+    font-size:0.86rem;
+    font-weight:500;
+    letter-spacing:0.02em;
+    position:relative;
+    padding:4px 0;
+    transition:color .2s ease;
+  }
+  nav.links a:hover, nav.links a:focus-visible{color:var(--brass-bright);}
+  nav.links a::after{
+    content:'';
+    position:absolute;
+    left:0; bottom:-4px;
+    width:0; height:1px;
+    background:var(--brass-bright);
+    transition:width .25s ease;
+  }
+  nav.links a:hover::after{width:100%;}
+  .nav-cta{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:var(--brass);
+    color:var(--ink);
+    font-size:0.82rem;
+    font-weight:600;
+    padding:9px 18px;
+    border-radius:2px;
+    letter-spacing:0.02em;
+    transition:background .2s ease, transform .2s ease;
+  }
+  .nav-cta:hover{background:var(--brass-bright); transform:translateY(-1px);}
+  .nav-toggle{display:none; background:none; border:none; color:var(--parchment); font-size:1.6rem; cursor:pointer;}
+
+  /* ===== HERO ===== */
+  .hero{
+    position:relative;
+    background:
+      radial-gradient(circle at 85% 18%, rgba(176,141,79,0.16), transparent 45%),
+      linear-gradient(180deg, var(--ink) 0%, var(--ink-2) 100%);
+    color:var(--parchment);
+    padding:172px 0 120px;
+    overflow:hidden;
+  }
+  .hero::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background-image:
+      repeating-linear-gradient(90deg, rgba(243,239,224,0.035) 0px, rgba(243,239,224,0.035) 1px, transparent 1px, transparent 120px);
+    pointer-events:none;
+  }
+  .hero-grid{
+    position:relative;
+    display:grid;
+    grid-template-columns:1.15fr 0.85fr;
+    gap:40px;
+    align-items:center;
+  }
+  .hero .eyebrow{color:var(--brass-bright); margin-bottom:22px; display:flex; align-items:center; gap:10px;}
+  .hero .eyebrow::before{content:''; width:26px; height:1px; background:var(--brass-bright); display:inline-block;}
+  .hero h1{
+    font-size:clamp(2.6rem, 5.4vw, 4.4rem);
+    line-height:1.03;
+    color:var(--parchment);
+  }
+  .hero h1 em{
+    font-style:italic;
+    font-weight:450;
+    color:var(--brass-bright);
+  }
+  .hero .role{
+    font-size:1.25rem;
+    color:var(--parchment-dim);
+    margin-top:18px;
+    font-weight:400;
+    font-family:'Fraunces', serif;
+    font-style:italic;
+  }
+  .docket-line{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.78rem;
+    letter-spacing:0.06em;
+    color:var(--parchment-dim);
+    margin-top:30px;
+    padding-top:22px;
+    border-top:1px solid var(--line-dark);
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px 14px;
+  }
+  .docket-line b{color:var(--brass-bright); font-weight:500;}
+  .hero-ctas{
+    margin-top:40px;
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    padding:14px 26px;
+    font-size:0.88rem;
+    font-weight:600;
+    letter-spacing:0.02em;
+    border-radius:2px;
+    transition:all .22s ease;
+    border:1px solid transparent;
+    cursor:pointer;
+  }
+  .btn-primary{background:var(--brass); color:var(--ink);}
+  .btn-primary:hover{background:var(--brass-bright); transform:translateY(-2px); box-shadow:0 12px 24px -10px rgba(176,141,79,0.5);}
+  .btn-outline{border-color:rgba(243,239,224,0.35); color:var(--parchment);}
+  .btn-outline:hover{border-color:var(--brass-bright); color:var(--brass-bright);}
+
+  /* Seal */
+  .seal-wrap{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+  }
+  .seal{
+    width:250px; height:250px;
+    animation: spin 60s linear infinite;
+  }
+  @media (prefers-reduced-motion: reduce){ .seal{animation:none;} }
+  .seal-static{
+    position:absolute;
+    width:250px; height:250px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  @keyframes spin{ to{ transform:rotate(360deg); } }
+
+  /* ===== SECTION SHARED ===== */
+  section{padding:110px 0;}
+  .section-head{
+    max-width:640px;
+    margin-bottom:56px;
+  }
+  .section-head .eyebrow{color:var(--maroon); margin-bottom:14px;}
+  .section-head h2{
+    font-size:clamp(1.9rem, 3.4vw, 2.6rem);
+    color:var(--ink);
+  }
+  .section-head p{
+    margin-top:16px;
+    color:#4A473F;
+    font-size:1.02rem;
+  }
+
+  /* ===== ABOUT ===== */
+  .about{background:var(--parchment);}
+  .about-grid{
+    display:grid;
+    grid-template-columns:0.9fr 1.1fr;
+    gap:70px;
+    align-items:start;
+  }
+  .about-photo{
+    position:relative;
+    width:100%;
+    max-width:280px;
+    aspect-ratio:3/4;
+    margin-bottom:28px;
+    border:1px solid var(--brass);
+    padding:10px;
+  }
+  .about-photo::before,
+  .about-photo::after{
+    content:'';
+    position:absolute;
+    width:22px; height:22px;
+    border:1px solid var(--brass);
+  }
+  .about-photo::before{ top:-8px; left:-8px; border-right:none; border-bottom:none; }
+  .about-photo::after{ bottom:-8px; right:-8px; border-left:none; border-top:none; }
+  .about-photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    filter:grayscale(0.15) contrast(1.03);
+  }
+  .about-photo-caption{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.68rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--maroon);
+    margin-top:12px;
+  }
+  .about-lead h2{
+    font-size:clamp(1.8rem, 3vw, 2.3rem);
+    line-height:1.2;
+    color:var(--ink);
+  }
+  .about-body p{color:#4A473F; margin-bottom:18px; font-size:1.02rem;}
+  .about-body p:first-child{
+    font-family:'Fraunces', serif;
+    font-size:1.2rem;
+    color:var(--ink);
+    font-weight:450;
+    line-height:1.5;
+  }
+  .stat-row{
+    margin-top:36px;
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:0;
+    border-top:1px solid var(--line-light);
+    padding-top:28px;
+  }
+  .stat{padding-right:20px; border-right:1px solid var(--line-light);}
+  .stat:last-child{border-right:none;}
+  .stat b{
+    display:block;
+    font-family:'Fraunces', serif;
+    font-size:2.1rem;
+    color:var(--maroon);
+    font-weight:600;
+  }
+  .stat span{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.7rem;
+    letter-spacing:0.06em;
+    text-transform:uppercase;
+    color:#6b6759;
+  }
+
+  /* ===== PRACTICE AREAS ===== */
+  .practice{background:var(--parchment-dim);}
+  .practice-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:28px;
+  }
+  .practice-card{
+    background:var(--parchment);
+    border:1px solid var(--line-light);
+    padding:44px 38px;
+    position:relative;
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .practice-card:hover{transform:translateY(-6px); box-shadow:var(--shadow);}
+  .practice-card .tag{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.7rem;
+    letter-spacing:0.1em;
+    color:var(--brass);
+    text-transform:uppercase;
+    border:1px solid var(--brass);
+    display:inline-block;
+    padding:4px 10px;
+    margin-bottom:22px;
+  }
+  .practice-card h3{
+    font-size:1.5rem;
+    color:var(--ink);
+    margin-bottom:20px;
+  }
+  .practice-card ul li{
+    padding:10px 0;
+    border-top:1px solid var(--line-light);
+    font-size:0.95rem;
+    color:#3d3a33;
+    display:flex;
+    gap:10px;
+  }
+  .practice-card ul li::before{
+    content:'—';
+    color:var(--maroon);
+    flex-shrink:0;
+  }
+
+  /* ===== COURTS ===== */
+  .courts{
+    background:linear-gradient(180deg, var(--ink-2), var(--ink));
+    color:var(--parchment);
+  }
+  .courts .section-head .eyebrow{color:var(--brass-bright);}
+  .courts .section-head h2{color:var(--parchment);}
+  .courts .section-head p{color:var(--parchment-dim);}
+  .court-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:1px;
+    background:var(--line-dark);
+    border:1px solid var(--line-dark);
+  }
+  .court-item{
+    background:var(--ink);
+    padding:44px 40px;
+  }
+  .court-icon{width:34px; height:34px; margin-bottom:24px;}
+  .court-item h3{
+    font-size:1.3rem;
+    color:var(--parchment);
+    margin-bottom:12px;
+  }
+  .court-item p{color:var(--parchment-dim); font-size:0.94rem;}
+
+  /* ===== CONTACT + LOCATION ===== */
+  .contact{background:var(--parchment);}
+  .panel-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:28px;
+    align-items:stretch;
+  }
+  .panel{
+    background:var(--ink);
+    color:var(--parchment);
+    padding:46px 42px;
+    position:relative;
+  }
+  .panel.location-panel{padding:0; overflow:hidden; display:flex; flex-direction:column;}
+  .panel .eyebrow{color:var(--brass-bright); margin-bottom:12px;}
+  .panel h3{
+    font-size:1.55rem;
+    color:var(--parchment);
+    margin-bottom:26px;
+  }
+  .contact-row{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    padding:16px 0;
+    border-top:1px solid var(--line-dark);
+  }
+  .contact-row:last-of-type{border-bottom:1px solid var(--line-dark);}
+  .contact-row .ico{
+    width:38px; height:38px;
+    flex-shrink:0;
+    border:1px solid var(--brass);
+    border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    color:var(--brass-bright);
+  }
+  .contact-row .label{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.68rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--parchment-dim);
+    margin-bottom:3px;
+  }
+  .contact-row .val{
+    font-size:1.02rem;
+    font-weight:500;
+    color:var(--parchment);
+  }
+  .contact-row a.val:hover{color:var(--brass-bright);}
+
+  .contact-form{margin-top:30px;}
+  .form-row{margin-bottom:16px;}
+  .form-row label{
+    display:block;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.68rem;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--parchment-dim);
+    margin-bottom:8px;
+  }
+  .form-row input, .form-row textarea{
+    width:100%;
+    background:rgba(243,239,224,0.06);
+    border:1px solid var(--line-dark);
+    color:var(--parchment);
+    padding:12px 14px;
+    font-family:'Inter', sans-serif;
+    font-size:0.92rem;
+    border-radius:2px;
+    transition:border-color .2s ease;
+  }
+  .form-row input:focus, .form-row textarea:focus{
+    outline:none;
+    border-color:var(--brass-bright);
+  }
+  .form-row textarea{resize:vertical; min-height:90px;}
+  .form-note{
+    font-size:0.78rem;
+    color:var(--parchment-dim);
+    margin-top:14px;
+  }
+
+  .location-panel iframe{
+    width:100%;
+    height:340px;
+    border:0;
+    filter:grayscale(0.15) contrast(1.05);
+  }
+  .location-body{padding:32px 38px 38px;}
+  .location-body p{color:var(--parchment-dim); font-size:0.92rem; margin-bottom:20px;}
+  .hours-table{width:100%; margin-top:6px;}
+  .hours-table tr{border-top:1px solid var(--line-dark);}
+  .hours-table td{
+    padding:11px 0;
+    font-size:0.9rem;
+    color:var(--parchment-dim);
+  }
+  .hours-table td:last-child{
+    text-align:right;
+    color:var(--parchment);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.82rem;
+  }
+
+  /* ===== FOOTER ===== */
+  footer{
+    background:var(--ink);
+    color:var(--parchment-dim);
+    padding:48px 0 32px;
+    border-top:1px solid var(--line-dark);
+  }
+  .footer-inner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+  }
+  .footer-brand{
+    font-family:'Fraunces', serif;
+    color:var(--parchment);
+    font-size:1.05rem;
+  }
+  .footer-brand span{color:var(--brass-bright);}
+  .footer-meta{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.72rem;
+    letter-spacing:0.04em;
+    color:var(--parchment-dim);
+    text-align:right;
+  }
+
+  /* ===== REVEAL ===== */
+  .reveal{opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.is-visible{opacity:1; transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){ .reveal{opacity:1; transform:none; transition:none;} }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width:920px){
+    .hero-grid{grid-template-columns:1fr; text-align:left;}
+    .seal-wrap{margin-top:50px; justify-content:flex-start;}
+    .about-grid, .practice-grid, .court-grid, .panel-grid{grid-template-columns:1fr;}
+    .stat-row{grid-template-columns:1fr 1fr 1fr;}
+  }
+  @media (max-width:720px){
+    nav.links{
+      position:fixed; top:66px; right:0; left:0;
+      background:var(--ink);
+      flex-direction:column;
+      padding:20px 32px 30px;
+      gap:0;
+      border-bottom:1px solid var(--line-dark);
+      transform:translateY(-140%);
+      transition:transform .3s ease;
+    }
+    nav.links.open{transform:translateY(0);}
+    nav.links a{padding:14px 0; border-bottom:1px solid var(--line-dark); width:100%;}
+    .nav-cta{display:none;}
+    .nav-toggle{display:block;}
+    .hero{padding:150px 0 90px;}
+    section{padding:76px 0;}
+    .stat-row{grid-template-columns:1fr; gap:18px;}
+    .stat{border-right:none; border-bottom:1px solid var(--line-light); padding-bottom:18px;}
+    .footer-inner{flex-direction:column; align-items:flex-start;}
+    .footer-meta{text-align:left;}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">Mohan Singh Arora <span>Adv.</span></a>
+    <nav class="links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#practice">Practice Areas</a>
+      <a href="#courts">Court Presence</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="tel:+919855466364" class="nav-cta">Call Now</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Advocate · Ludhiana, Punjab</p>
+        <h1>Mohan Singh Arora<br><em>Advocate</em></h1>
+        <p class="role">Civil, Criminal &amp; Revenue Law</p>
+        <div class="docket-line">
+          <span><b>21+ YRS</b> AT THE BAR</span>
+          <span>·</span>
+          <span>DISTRICT COURT, LUDHIANA</span>
+          <span>·</span>
+          <span>PUNJAB &amp; HARYANA HIGH COURT</span>
+        </div>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-primary">Get in Touch</a>
+          <a href="tel:+919855466364" class="btn btn-outline">Call 98554 66364</a>
+        </div>
+      </div>
+      <div class="seal-wrap">
+        <svg class="seal" viewBox="0 0 250 250" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <path id="sealCircle" d="M 125,125 m -95,0 a 95,95 0 1,1 190,0 a 95,95 0 1,1 -190,0"/>
+          </defs>
+          <circle cx="125" cy="125" r="120" fill="none" stroke="#B08D4F" stroke-width="1" opacity="0.5"/>
+          <circle cx="125" cy="125" r="95" fill="none" stroke="#B08D4F" stroke-width="1.4"/>
+          <text font-family="IBM Plex Mono, monospace" font-size="11" letter-spacing="3" fill="#C9A661">
+            <textPath href="#sealCircle" startOffset="2%">ADVOCATE · MOHAN SINGH ARORA · LUDHIANA ·</textPath>
+          </text>
+        </svg>
+        <div class="seal-static">
+          <svg width="90" height="90" viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="45" y1="16" x2="45" y2="66" stroke="#F3EFE0" stroke-width="1.4"/>
+            <line x1="16" y1="30" x2="74" y2="30" stroke="#F3EFE0" stroke-width="1.4"/>
+            <path d="M16 30 L8 46 A10 10 0 0 0 24 46 Z" stroke="#F3EFE0" stroke-width="1.2" fill="none"/>
+            <path d="M74 30 L66 46 A10 10 0 0 0 82 46 Z" stroke="#F3EFE0" stroke-width="1.2" fill="none"/>
+            <line x1="8" y1="46" x2="24" y2="46" stroke="#F3EFE0" stroke-width="1"/>
+            <line x1="66" y1="46" x2="82" y2="46" stroke="#F3EFE0" stroke-width="1"/>
+            <path d="M32 74 L58 74 L52 66 L38 66 Z" stroke="#F3EFE0" stroke-width="1.2" fill="none"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about-grid reveal">
+      <div class="about-lead">
+        <div class="about-photo-caption">Mohan Singh Arora, Advocate</div>
+        <p class="eyebrow" style="color:var(--maroon); margin-bottom:14px; margin-top:26px;">About</p>
+        <h2>Steady counsel, built over two decades in court.</h2><br>
+        <div class="about-photo">
+          <img src="advocate-photo.jpg" alt="Mohan Singh Arora, Advocate">
+        </div>
+      </div>
+      <div class="about-body">
+        <p>Mohan Singh Arora has practised law in Ludhiana for more than 21 years, representing clients in both civil and criminal matters before the District Courts of Ludhiana and the Punjab &amp; Haryana High Court.</p>
+        <p>His practice covers the full range of civil litigation — property, contracts, recovery and family matters — alongside criminal defence work including bail, trial, and appeal. Every matter is handled with direct, personal attention from consultation through to the final hearing.</p>
+        <p>Clients come to the office for clear guidance, honest assessment of a case, and a lawyer who shows up prepared — for a first FIR as readily as for a High Court revision.</p>
+        <div class="stat-row">
+          <div class="stat"><b>21+</b><span>Years at the Bar</span></div>
+          <div class="stat"><b>2</b><span>Courts of Practice</span></div>
+          <div class="stat"><b>C&amp;C</b><span>Civil &amp; Criminal</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRACTICE AREAS -->
+  <section class="practice" id="practice">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Practice Areas</p>
+        <h2>Where the practice is built</h2>
+        <p>Two areas of focused, day-to-day litigation — civil and criminal — handled from filing through final judgment.</p>
+      </div>
+      <div class="practice-grid">
+        <div class="practice-card reveal">
+          <span class="tag">Civil</span>
+          <h3>Civil Litigation</h3>
+          <ul>
+            <li>Property &amp; title disputes</li>
+            <li>Contract &amp; recovery suits</li>
+            <li>Family &amp; matrimonial matters</li>
+            <li>Tenancy &amp; rent disputes</li>
+            <li>Civil appeals &amp; revisions</li>
+          </ul>
+        </div>
+        <div class="practice-card reveal">
+          <span class="tag">Criminal</span>
+          <h3>Criminal Defence</h3>
+          <ul>
+            <li>Bail &amp; anticipatory bail applications</li>
+            <li>FIR quashing petitions</li>
+            <li>Criminal trials &amp; defence</li>
+            <li>Cheque dishonour (NI Act) cases</li>
+            <li>Criminal appeals &amp; revisions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURT PRESENCE -->
+  <section class="courts" id="courts">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Court Presence</p>
+        <h2>Where matters are heard</h2>
+        <p>Regular appearances at two levels — the trial courts of Ludhiana, and the High Court for appeals, revisions, and writs.</p>
+      </div>
+      <div class="court-grid reveal">
+        <div class="court-item">
+          <svg class="court-icon" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 14 L17 6 L30 14" stroke="#C9A661" stroke-width="1.4"/>
+            <rect x="6" y="15" width="22" height="2" fill="#C9A661"/>
+            <line x1="8" y1="17" x2="8" y2="26" stroke="#C9A661" stroke-width="1.4"/>
+            <line x1="14" y1="17" x2="14" y2="26" stroke="#C9A661" stroke-width="1.4"/>
+            <line x1="20" y1="17" x2="20" y2="26" stroke="#C9A661" stroke-width="1.4"/>
+            <line x1="26" y1="17" x2="26" y2="26" stroke="#C9A661" stroke-width="1.4"/>
+            <rect x="5" y="26" width="24" height="2" fill="#C9A661"/>
+          </svg>
+          <h3>District Court, Ludhiana</h3>
+          <p>Day-to-day civil suits and criminal matters — filings, hearings, trials, and bail applications heard at the district level.</p>
+        </div>
+        <div class="court-item">
+          <svg class="court-icon" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="17" y1="4" x2="17" y2="30" stroke="#C9A661" stroke-width="1.4"/>
+            <line x1="5" y1="10" x2="29" y2="10" stroke="#C9A661" stroke-width="1.4"/>
+            <path d="M5 10 L2 18 A6 6 0 0 0 14 18 Z" stroke="#C9A661" stroke-width="1.2" fill="none"/>
+            <path d="M29 10 L26 18 A6 6 0 0 0 38 18 Z" stroke="#C9A661" stroke-width="1.2" fill="none" transform="translate(-6,0)"/>
+            <path d="M10 30 L24 30 L21 24 L13 24 Z" stroke="#C9A661" stroke-width="1.2" fill="none"/>
+          </svg>
+          <h3>Punjab &amp; Haryana High Court</h3>
+          <p>Appeals, criminal &amp; civil revisions, writ petitions, and bail matters heard before the High Court at Chandigarh.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT + LOCATION -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Get in Touch</p>
+        <h2>Speak to the office</h2>
+        <p>Call directly for urgent matters, or send a message with a brief outline of the case and a suitable time to talk.</p>
+      </div>
+
+      <div class="panel-grid">
+        <!-- Get in touch panel -->
+        <div class="panel reveal">
+          <p class="eyebrow">Contact</p>
+          <h3>Get in Touch</h3>
+
+          <div class="contact-row">
+            <div class="ico">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="label">Phone</div>
+              <a class="val" href="tel:+919855466364">+91 98554 66364</a>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="ico">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="1"/></svg>
+            </div>
+            <div>
+              <div class="label">Email</div>
+              <a class="val" href="mailto:mohansinghadv04@gmail.com">mohansinghadv04@gmail.com</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-row">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="form-row">
+              <label for="message">Brief outline of your matter</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Send Message</button>
+            <p class="form-note">Sends directly to mohansinghadv04@gmail.com via your email app. For urgent matters, please call.</p>
+          </form>
+        </div>
+
+        <!-- Location panel -->
+        <div class="panel location-panel reveal">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d213.9687471689598!2d75.83526428166743!3d30.90064668723769!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391a830016280851%3A0xae29c6b4b3bd0f4a!2sAdvocate%20Mohan%20Singh%20Arora!5e0!3m2!1sen!2sin!4v1762698885345!5m2!1sen!2sin"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Office location on map"></iframe>
+          <div class="location-body">
+            <p class="eyebrow" style="color:var(--brass-bright); margin-bottom:10px;">Location</p>
+            <h3 style="margin-bottom:14px;">Office — Ludhiana</h3>
+            <p>Visit in person during office hours, or get directions from the map above.</p>
+            <table class="hours-table">
+              <tr><td>Monday – Friday</td><td>10:00 AM – 5:00 PM</td></tr>
+              <tr><td>Saturday – Sunday</td><td>Closed</td></tr>
+            </table>
+            <a href="https://www.google.com/maps/search/?api=1&query=Advocate%20Mohan%20Singh%20Arora%20Ludhiana" target="_blank" rel="noopener" class="btn btn-outline" style="margin-top:24px;">Get Directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-brand">Mohan Singh Arora <span>Advocate</span></div>
+    <div class="footer-meta">
+      DISTRICT COURT LUDHIANA · PUNJAB &amp; HARYANA HIGH COURT<br>
+      +91 98554 66364 · mohansinghadv04@gmail.com · © <span id="year"></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile nav toggle
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('is-visible'));
+  }
+
+  // Contact form -> mailto
+  const form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = document.getElementById('name').value;
+    const phone = document.getElementById('phone').value;
+    const message = document.getElementById('message').value;
+    const subject = encodeURIComponent('New enquiry from ' + name);
+    const body = encodeURIComponent(
+      'Name: ' + name + '\nPhone: ' + phone + '\n\nMessage:\n' + message
+    );
+    window.location.href = 'mailto:mohansinghadv04@gmail.com?subject=' + subject + '&body=' + body;
+  });
+</script>
+
+</body>
+</html>
